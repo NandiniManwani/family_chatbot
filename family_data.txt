@@ -1,0 +1,27 @@
+Nandini:
+Age: 26
+Occupation: Product Manager at PrimeTraces
+Hobbies: Badminton, dancing, learning swing
+
+Haresh (Father):
+Age: 52
+Occupation: Businessman, runs a medicine shop
+Hobbies: Singing, especially karaoke
+
+Madhuri (Mother):
+Age: 52
+Occupation: Housewife, also teaches meditation and self-discovery
+Hobbies: Dancing, yoga, spirituality, cooking
+
+Sonuj (Brother):
+Age: 20
+Occupation: Medical student in Bhopal
+Hobbies: Basketball
+w
+Nikita (Sister):
+Age: 17
+Hobbies: Sports (cricket, badminton), dancing, painting
+
+Nishita (Sister):
+Age: 17
+Hobbies: Painting, cricket (state-level), taekwondo, singing
